@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="visao_geral_rh.jpg">
+</p>
+
 # RH Analytics Dashboard
 
 ## 📊 Projeto de People Analytics
