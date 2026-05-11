@@ -67,6 +67,15 @@ RH-ANALYTICS-DASHBOARD/
 
 ---
 
+## 📌 Principais Insights
+
+- Departamento comercial possui maior folha salarial
+- Maior concentração de funcionários está na área operacional
+- Tempo médio de empresa indica baixa retenção
+- Diferença salarial significativa entre cargos estratégicos
+
+---
+
 ## 🎯 Objetivo do projeto
 
 Transformar dados de Recursos Humanos em insights estratégicos utilizando SQL para tratamento e modelagem dos dados e Power BI para visualização analítica.
